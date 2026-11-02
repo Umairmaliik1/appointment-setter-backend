@@ -2,11 +2,10 @@ venv
 .venv
 __pycache__
 nginx
+.env
 env-prod
 .idea*
 firestore-export-*
 *.jsonl
 *.dump
 *.sql
-.env
-node_modules
